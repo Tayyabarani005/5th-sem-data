@@ -1,0 +1,2 @@
+partd
+type partd
